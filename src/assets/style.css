@@ -1,1 +1,6 @@
-@import 'tailwindcss';
+@import "tailwindcss";
+
+body {
+  font-family: 'Silkscreen', monospace;
+  background-color: #000000;
+}
